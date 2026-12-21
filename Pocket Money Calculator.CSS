@@ -1,0 +1,23 @@
+body {
+    background: linear-gradient(lightgreen, lightyellow);
+    min-height: 100vh;
+    text-align: center;
+    padding: 20px;
+    background-color: white;
+    border: 4px dashed green;
+    border-radius: 20px;
+    box-shadow: 5px 5px 10px gray;
+}
+
+h1 {
+    color: darkgreen;
+}
+
+h2 {
+    color: green;
+}
+
+p {
+    font-size: 18px;
+    color: darkblue;
+}
